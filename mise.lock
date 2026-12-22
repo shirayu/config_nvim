@@ -49,6 +49,6 @@ url = "https://github.com/latex-lsp/texlab/releases/download/v5.26.0/texlab-x86_
 url_api = "https://api.github.com/repos/latex-lsp/texlab/releases/assets/457926468"
 
 [[tools."go:golang.org/x/tools/gopls"]]
-version = "0.24.0"
+version = "0.25.0"
 backend = "go:golang.org/x/tools/gopls"
 specifiers = ["latest"]

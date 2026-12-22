@@ -2,10 +2,10 @@
   "author": "",
   "description": "",
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.11",
     "@taplo/cli": "^0.7.0",
-    "@tombi-toml/cli": "^1.11.3",
-    "markdownlint-cli2": "^0.24.2",
+    "@tombi-toml/cli": "^1.12.1",
+    "markdownlint-cli2": "^0.25.0",
     "npm-run-all2": "^9.1.0"
   },
   "engines": {
