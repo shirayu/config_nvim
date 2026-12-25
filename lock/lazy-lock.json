@@ -1,10 +1,10 @@
 {
   "Comment.nvim": { "branch": "master", "commit": "e30b7f2008e52442154b66f7c519bfd2f1e32acb" },
   "barbar.nvim": { "branch": "master", "commit": "337ecfadb8bf005050990bf2f624dc4fc828dabd" },
-  "coc.nvim": { "branch": "release", "commit": "6330c53bd77a855eecac720bee39093b71dafbe3" },
+  "coc.nvim": { "branch": "release", "commit": "2314ea9892c93a190c35b9aad0a0e069aac19076" },
   "gitsigns.nvim": { "branch": "main", "commit": "af9d944f1975414b5642cc189fb80af65f04d547" },
-  "hlchunk.nvim": { "branch": "main", "commit": "df7664738472f1299d9840dbc026319aae3d47d5" },
-  "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
+  "hlchunk.nvim": { "branch": "main", "commit": "bca38dd7ff5e3ad06a8de7a3e72e0570fb23bca3" },
+  "lazy.nvim": { "branch": "main", "commit": "bd97f99410c0297f142a22fed82620876ac78a49" },
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
   "numb.nvim": { "branch": "master", "commit": "40548e23f3b053defdc5daa99943e05132b99cc9" },
   "nvim-colorizer.lua": { "branch": "master", "commit": "72a05f62c52241bc7441c820eb53946f92b2e6a4" },
